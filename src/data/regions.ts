@@ -7,7 +7,7 @@ import type { NavLink } from "./types";
  * Hrefs follow existing project routes:
  * - inventory markets → /{slug}
  * - marketing markets → /countries/{slug}
- * - international → /international (cookie-free; `/` geo-redirects LT→/lt, FI→/fi)
+ * - international → /international (cookie-free; `/` geo-redirects LT→/lt, FI→/fi, IE→/ie)
  */
 export type RegionOption = {
   code: string;
@@ -58,12 +58,17 @@ export const regionOptions: RegionOption[] = [
     matchPaths: ["/fi", "/fi-en", "/finland", "/countries/finland"],
   },
   {
-    code: "uk",
-    name: "United Kingdom",
-    flag: "🇬🇧",
-    href: "/countries/united-kingdom",
-    contactHref: "/international#become-a-partner",
-    matchPaths: ["/countries/united-kingdom"],
+    code: "ie",
+    name: "Ireland",
+    flag: "🇮🇪",
+    href: "/ie",
+    contactHref: "/ie#contact",
+    navLinks: [
+      { label: "Pricing", href: "/ie#advertising-prices" },
+      { label: "Upcoming batches", href: "/ie#upcoming-batches" },
+      { label: "Contact us", href: "/ie#contact" },
+    ],
+    matchPaths: ["/ie", "/ireland", "/countries/ireland"],
   },
   {
     code: "international",
@@ -118,6 +123,11 @@ function localeBaseForRegion(
   if (regionCode === "fi") {
     if (normalized === "/fi-en" || normalized.startsWith("/fi-en/")) return "/fi-en";
     if (normalized === "/fi" || normalized.startsWith("/fi/")) return "/fi";
+    return null;
+  }
+
+  if (regionCode === "ie") {
+    if (normalized === "/ie" || normalized.startsWith("/ie/")) return "/ie";
     return null;
   }
 

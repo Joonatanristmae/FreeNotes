@@ -66,6 +66,10 @@ export type LithuaniaPageCopy = {
       sold: string;
     };
   };
+  partners: {
+    title: string;
+    subtitle: string;
+  };
   contact: {
     title: string;
     subtitle: string;
@@ -110,7 +114,7 @@ const en: LithuaniaPageCopy = {
     headlineAccent1: "free notebooks",
     headlineMiddle: " to students with ",
     headlineAccent2: "your advertising",
-    imageAlt: "Open FreeNotes notebooks with advertising",
+    imageAlt: "Stack of FreeNotes notebooks with a free notebooks sign",
     primaryCta: "View upcoming batches",
     secondaryCta: "Contact us",
   },
@@ -211,6 +215,11 @@ const en: LithuaniaPageCopy = {
       sold: "Sold",
     },
   },
+  partners: {
+    title: "Previous partners",
+    subtitle:
+      "Over the past 2 years we have distributed 30,000 notebooks to high school students in Estonia. Now we want to bring this to Lithuanian university students as well.",
+  },
   contact: {
     title: "Contact us",
     subtitle:
@@ -252,14 +261,14 @@ const en: LithuaniaPageCopy = {
       description:
         "The bottom strip on a standard page. (46 per notebook in total)",
       priceSuffix: "+VAT / 1 page in 5000 notebooks",
-      size: "A4 strip (210 × 45 mm)",
+      size: "A4 strip (210 × 40 mm)",
     },
     vaheleht: {
       name: "Middle full page",
       description:
         "Full A4 page in the middle of the notebook. (2 per notebook in total)",
       priceSuffix: "+VAT / 5000 notebooks",
-      size: "A4 spread (420 × 297 mm)",
+      size: "A4 (210 × 297 mm)",
     },
     "tagakaane-sisekylg": {
       name: "Inside back cover",
@@ -310,7 +319,7 @@ const lt: LithuaniaPageCopy = {
     headlineAccent1: "nemokamus sąsiuvinius",
     headlineMiddle: " studentams su ",
     headlineAccent2: "jūsų reklama",
-    imageAlt: "Atversti FreeNotes sąsiuviniai su reklama",
+    imageAlt: "FreeNotes sąsiuvinių krūva su ženklu „Nemokami sąsiuviniai“",
     primaryCta: "Žiūrėti artėjančias laidas",
     secondaryCta: "Susisiekti",
   },
@@ -411,6 +420,11 @@ const lt: LithuaniaPageCopy = {
       sold: "Parduota",
     },
   },
+  partners: {
+    title: "Ankstesni partneriai",
+    subtitle:
+      "Per pastaruosius 2 metus Estijoje išdalijome 30 000 sąsiuvinių vidurinių mokyklų mokiniams. Dabar norime tai atnešti ir Lietuvos universitetų studentams.",
+  },
   contact: {
     title: "Susisiekite su mumis",
     subtitle:
@@ -452,14 +466,14 @@ const lt: LithuaniaPageCopy = {
       description:
         "Apatinė juosta standartiniame puslapyje. (iš viso 46 viename sąsiuvinyje)",
       priceSuffix: "+PVM / 1 puslapis 5000 sąsiuvinių",
-      size: "A4 juosta (210 × 45 mm)",
+      size: "A4 juosta (210 × 40 mm)",
     },
     vaheleht: {
       name: "Pilnas vidurinis puslapis",
       description:
         "Visas A4 puslapis sąsiuvinio viduryje. (iš viso 2 viename sąsiuvinyje)",
       priceSuffix: "+PVM / 5000 sąsiuvinių",
-      size: "A4 skleidinys (420 × 297 mm)",
+      size: "A4 (210 × 297 mm)",
     },
     "tagakaane-sisekylg": {
       name: "Vidinė galinio viršelio pusė",

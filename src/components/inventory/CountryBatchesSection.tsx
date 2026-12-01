@@ -12,11 +12,12 @@ import {
   getFinlandPageCopy,
   type FinlandLocale,
 } from "@/data/countries/finland/i18n";
+import { getIrelandPageCopy } from "@/data/countries/ireland/i18n";
 
 type CountryBatchesSectionProps = {
   inventory: CountryInventory;
   /** Loads locale strings on the client (avoids passing functions as props). */
-  market?: "lt" | "fi";
+  market?: "lt" | "fi" | "ie";
   locale?: LithuaniaLocale | FinlandLocale;
 };
 
@@ -31,7 +32,9 @@ export function CountryBatchesSection({
       ? getLithuaniaPageCopy(locale)
       : market === "fi" && (locale === "fi" || locale === "en")
         ? getFinlandPageCopy(locale)
-        : null;
+        : market === "ie"
+          ? getIrelandPageCopy()
+          : null;
 
   const handleReservePlacement = useCallback(
     (batch: NotebookBatch, placementId: string) => {

@@ -16,6 +16,7 @@ type HeroCta = {
 
 type HeroProps = {
   headline?: ReactNode;
+  imageSrc?: string;
   imageAlt?: string;
   primaryCta?: HeroCta;
   secondaryCta?: HeroCta;
@@ -31,8 +32,11 @@ const defaultSecondary: HeroCta = {
   label: "Contact us",
 };
 
+const defaultImageSrc = "/uuemad%20vihkud%20avatud.png";
+
 export function Hero({
   headline = defaultHeadline,
+  imageSrc = defaultImageSrc,
   imageAlt = "Open FreeNotes notebooks with advertising",
   primaryCta = defaultPrimary,
   secondaryCta = defaultSecondary,
@@ -52,7 +56,7 @@ export function Hero({
           <div className="relative -mt-20 mx-auto w-[88%] max-w-md sm:-mt-24 sm:max-w-lg">
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img
-              src="/uuemad%20vihkud%20avatud.png"
+              src={imageSrc}
               alt={imageAlt}
               width={2400}
               height={1800}
@@ -91,7 +95,7 @@ export function Hero({
         <div>
           {/* eslint-disable-next-line @next/next/no-img-element */}
           <img
-            src="/uuemad%20vihkud%20avatud.png"
+            src={imageSrc}
             alt={imageAlt}
             width={2400}
             height={1800}

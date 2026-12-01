@@ -66,6 +66,10 @@ export type FinlandPageCopy = {
       sold: string;
     };
   };
+  partners: {
+    title: string;
+    subtitle: string;
+  };
   contact: {
     title: string;
     subtitle: string;
@@ -109,7 +113,7 @@ const en: FinlandPageCopy = {
     headlineAccent1: "free notebooks",
     headlineMiddle: " to students with ",
     headlineAccent2: "your advertising",
-    imageAlt: "Open FreeNotes notebooks with advertising",
+    imageAlt: "Stack of FreeNotes notebooks with a free notebooks sign",
     primaryCta: "View upcoming batches",
     secondaryCta: "Contact us",
   },
@@ -210,6 +214,11 @@ const en: FinlandPageCopy = {
       sold: "Sold",
     },
   },
+  partners: {
+    title: "Previous partners",
+    subtitle:
+      "Over the past 2 years we have distributed 30,000 notebooks to high school students in Estonia. Now we want to bring this to Finnish university students as well.",
+  },
   contact: {
     title: "Contact us",
     subtitle:
@@ -251,14 +260,14 @@ const en: FinlandPageCopy = {
       description:
         "The bottom strip on a standard page. (46 per notebook in total)",
       priceSuffix: "+VAT / 1 page in 5000 notebooks",
-      size: "A4 strip (210 × 45 mm)",
+      size: "A4 strip (210 × 40 mm)",
     },
     vaheleht: {
       name: "Middle full page",
       description:
         "Full A4 page in the middle of the notebook. (2 per notebook in total)",
       priceSuffix: "+VAT / 5000 notebooks",
-      size: "A4 spread (420 × 297 mm)",
+      size: "A4 (210 × 297 mm)",
     },
     "tagakaane-sisekylg": {
       name: "Inside back cover",
@@ -305,7 +314,7 @@ const fi: FinlandPageCopy = {
     headlineAccent1: "ilmaisia vihkoja",
     headlineMiddle: " opiskelijoille ",
     headlineAccent2: "mainoksellasi",
-    imageAlt: "Avoimia FreeNotes-vihkoja mainoksilla",
+    imageAlt: "Pino FreeNotes-vihkoja ja Ilmaisia vihkoja -kyltti",
     primaryCta: "Katso tulevat erät",
     secondaryCta: "Ota yhteyttä",
   },
@@ -406,6 +415,11 @@ const fi: FinlandPageCopy = {
       sold: "Myyty",
     },
   },
+  partners: {
+    title: "Aiemmat kumppanit",
+    subtitle:
+      "Viimeisen 2 vuoden aikana olemme jakaneet 30 000 vihkoa Viron lukiolaisille. Nyt haluamme tuoda tämän myös Suomen yliopisto-opiskelijoille.",
+  },
   contact: {
     title: "Ota yhteyttä",
     subtitle:
@@ -447,14 +461,14 @@ const fi: FinlandPageCopy = {
       description:
         "Alareunan kaista tavallisella sivulla. (yhteensä 46 per vihko)",
       priceSuffix: "+ALV / 1 sivu 5000 vihkossa",
-      size: "A4 kaista (210 × 45 mm)",
+      size: "A4 kaista (210 × 40 mm)",
     },
     vaheleht: {
-      name: "Koko keskiaukeama",
+      name: "Koko sivu keskellä",
       description:
         "Koko A4-sivu vihkon keskellä. (yhteensä 2 per vihko)",
       priceSuffix: "+ALV / 5000 vihkoa",
-      size: "A4 aukeama (420 × 297 mm)",
+      size: "A4 (210 × 297 mm)",
     },
     "tagakaane-sisekylg": {
       name: "Takakannen sisäpuoli",
@@ -482,8 +496,8 @@ const fi: FinlandPageCopy = {
         "inside-front": "Etukannen sisäpuoli",
         "inside-back": "Takakannen sisäpuoli",
         "back-cover": "Takakansi",
-        "page-25": "Koko keskiaukeama",
-        "page-26": "Koko keskiaukeama",
+        "page-25": "Koko sivu keskellä",
+        "page-26": "Koko sivu keskellä",
       },
     },
   },

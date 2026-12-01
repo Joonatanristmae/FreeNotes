@@ -72,9 +72,9 @@ export default function AboutPage() {
               European expansion
             </h2>
             <p className="mt-4 text-sm leading-relaxed text-muted">
-              Lithuania, Finland, and the United Kingdom are next. Our model is
-              built to scale country by country with local distribution networks
-              and market-specific packages.
+              Lithuania, Finland, and Ireland are next. Our model is built to
+              scale country by country with local distribution networks and
+              market-specific packages.
             </p>
           </article>
         </div>

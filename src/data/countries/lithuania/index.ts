@@ -22,7 +22,7 @@ export const lithuaniaInventory: CountryInventory = {
     title: "FreeNotes Lithuania",
     subtitle:
       "Free notebooks for Lithuanian students, funded by advertising.",
-    image: "/uuemad%20vihkud%20avatud.png",
+    image: "/nemokami-sasiuviniai.png",
   },
   distributionLocations: [
     {
@@ -87,7 +87,7 @@ export const lithuaniaInventory: CountryInventory = {
       name: "Standard Page Footer",
       description:
         "The bottom strip on a standard page. (46 per notebook in total)",
-      size: "A4 strip (210 × 45 mm)",
+      size: "A4 strip (210 × 40 mm)",
       image: "/hinnakiri2/tavaleht.png",
       imageRotation: 0,
       imageAlignTop: true,
@@ -100,7 +100,7 @@ export const lithuaniaInventory: CountryInventory = {
       name: "Middle full page",
       description:
         "Full A4 page in the middle of the notebook. (2 per notebook in total)",
-      size: "A4 spread (420 × 297 mm)",
+      size: "A4 (210 × 297 mm)",
       image: "/hinnakiri2/vaheleht.png",
       imagePosition: "left",
       price: 200,

@@ -190,13 +190,16 @@ export const countries: Country[] = [
     partners: [],
   },
   {
-    slug: "united-kingdom",
-    name: "United Kingdom",
-    flag: "🇬🇧",
-    active: false,
+    slug: "ireland",
+    name: "Ireland",
+    flag: "🇮🇪",
+    active: true,
+    hasInventory: true,
+    path: "/ie",
     hero: {
-      title: "FreeNotes United Kingdom",
-      subtitle: "Coming soon — UK market entry in preparation.",
+      title: "FreeNotes Ireland",
+      subtitle:
+        "Free notebooks for Irish students, funded by advertising.",
     },
     stats: [],
     universities: [],

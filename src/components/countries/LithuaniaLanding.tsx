@@ -5,6 +5,7 @@ import { DistributionLocations } from "@/components/inventory/DistributionLocati
 import { Benefits } from "@/components/sections/Benefits";
 import { Hero } from "@/components/sections/Hero";
 import { HowItWorks } from "@/components/sections/HowItWorks";
+import { PartnersPreview } from "@/components/sections/PartnersPreview";
 import {
   getLithuaniaPageCopy,
   getLocalizedLithuaniaInventory,
@@ -34,6 +35,7 @@ export function LithuaniaLanding({ locale }: LithuaniaLandingProps) {
     <>
       <Hero
         headline={headline}
+        imageSrc="/nemokami-sasiuviniai.png"
         imageAlt={copy.hero.imageAlt}
         primaryCta={{
           href: "#upcoming-batches",
@@ -50,6 +52,11 @@ export function LithuaniaLanding({ locale }: LithuaniaLandingProps) {
       />
 
       <Benefits title={copy.benefits.title} items={copy.benefits.items} />
+
+      <PartnersPreview
+        title={copy.partners.title}
+        subtitle={copy.partners.subtitle}
+      />
 
       <DistributionLocations
         countryName={inventory.name}
