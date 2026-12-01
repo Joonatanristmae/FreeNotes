@@ -246,39 +246,39 @@ const en: FinlandPageCopy = {
     esikaas: {
       name: "Front cover",
       description: "Highest visibility",
-      priceSuffix: "+VAT / 5000 notebooks",
+      priceSuffix: "+VAT / 10,000 notebooks",
       size: "A4 (210 × 297 mm)",
     },
     valemileht: {
       name: "Inside front cover",
       description: "",
-      priceSuffix: "+VAT / 5000 notebooks",
+      priceSuffix: "+VAT / 10,000 notebooks",
       size: "A4 half page (210 × 297 mm)",
     },
     tavaleht: {
       name: "Standard page footer",
       description:
         "The bottom strip on a standard page. (46 per notebook in total)",
-      priceSuffix: "+VAT / 1 page in 5000 notebooks",
+      priceSuffix: "+VAT / 1 page in 10,000 notebooks",
       size: "A4 strip (210 × 40 mm)",
     },
     vaheleht: {
       name: "Middle full page",
       description:
         "Full A4 page in the middle of the notebook. (2 per notebook in total)",
-      priceSuffix: "+VAT / 5000 notebooks",
+      priceSuffix: "+VAT / 10,000 notebooks",
       size: "A4 (210 × 297 mm)",
     },
     "tagakaane-sisekylg": {
       name: "Inside back cover",
       description: "",
-      priceSuffix: "+VAT / 5000 notebooks",
+      priceSuffix: "+VAT / 10,000 notebooks",
       size: "A4 (210 × 297 mm)",
     },
     tagakaas: {
       name: "Back cover",
       description: "",
-      priceSuffix: "+VAT / 5000 notebooks",
+      priceSuffix: "+VAT / 10,000 notebooks",
       size: "A4 (210 × 297 mm)",
     },
   },
@@ -447,39 +447,39 @@ const fi: FinlandPageCopy = {
     esikaas: {
       name: "Etukansi",
       description: "Suurin näkyvyys",
-      priceSuffix: "+ALV / 5000 vihkoa",
+      priceSuffix: "+ALV / 10 000 vihkoa",
       size: "A4 (210 × 297 mm)",
     },
     valemileht: {
       name: "Etukannen sisäpuoli",
       description: "",
-      priceSuffix: "+ALV / 5000 vihkoa",
+      priceSuffix: "+ALV / 10 000 vihkoa",
       size: "A4 puolikas (210 × 297 mm)",
     },
     tavaleht: {
       name: "Tavallisen sivun alatunniste",
       description:
         "Alareunan kaista tavallisella sivulla. (yhteensä 46 per vihko)",
-      priceSuffix: "+ALV / 1 sivu 5000 vihkossa",
+      priceSuffix: "+ALV / 1 sivu 10 000 vihkossa",
       size: "A4 kaista (210 × 40 mm)",
     },
     vaheleht: {
       name: "Koko sivu keskellä",
       description:
         "Koko A4-sivu vihkon keskellä. (yhteensä 2 per vihko)",
-      priceSuffix: "+ALV / 5000 vihkoa",
+      priceSuffix: "+ALV / 10 000 vihkoa",
       size: "A4 (210 × 297 mm)",
     },
     "tagakaane-sisekylg": {
       name: "Takakannen sisäpuoli",
       description: "",
-      priceSuffix: "+ALV / 5000 vihkoa",
+      priceSuffix: "+ALV / 10 000 vihkoa",
       size: "A4 (210 × 297 mm)",
     },
     tagakaas: {
       name: "Takakansi",
       description: "",
-      priceSuffix: "+ALV / 5000 vihkoa",
+      priceSuffix: "+ALV / 10 000 vihkoa",
       size: "A4 (210 × 297 mm)",
     },
   },

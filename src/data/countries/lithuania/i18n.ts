@@ -247,39 +247,39 @@ const en: LithuaniaPageCopy = {
     esikaas: {
       name: "Front cover",
       description: "Highest visibility",
-      priceSuffix: "+VAT / 5000 notebooks",
+      priceSuffix: "+VAT / 10,000 notebooks",
       size: "A4 (210 × 297 mm)",
     },
     valemileht: {
       name: "Inside front cover",
       description: "",
-      priceSuffix: "+VAT / 5000 notebooks",
+      priceSuffix: "+VAT / 10,000 notebooks",
       size: "A4 half page (210 × 297 mm)",
     },
     tavaleht: {
       name: "Standard page footer",
       description:
         "The bottom strip on a standard page. (46 per notebook in total)",
-      priceSuffix: "+VAT / 1 page in 5000 notebooks",
+      priceSuffix: "+VAT / 1 page in 10,000 notebooks",
       size: "A4 strip (210 × 40 mm)",
     },
     vaheleht: {
       name: "Middle full page",
       description:
         "Full A4 page in the middle of the notebook. (2 per notebook in total)",
-      priceSuffix: "+VAT / 5000 notebooks",
+      priceSuffix: "+VAT / 10,000 notebooks",
       size: "A4 (210 × 297 mm)",
     },
     "tagakaane-sisekylg": {
       name: "Inside back cover",
       description: "",
-      priceSuffix: "+VAT / 5000 notebooks",
+      priceSuffix: "+VAT / 10,000 notebooks",
       size: "A4 (210 × 297 mm)",
     },
     tagakaas: {
       name: "Back cover",
       description: "",
-      priceSuffix: "+VAT / 5000 notebooks",
+      priceSuffix: "+VAT / 10,000 notebooks",
       size: "A4 (210 × 297 mm)",
     },
   },
@@ -452,39 +452,39 @@ const lt: LithuaniaPageCopy = {
     esikaas: {
       name: "Priekinis viršelis",
       description: "Didžiausias matomumas",
-      priceSuffix: "+PVM / 5000 sąsiuvinių",
+      priceSuffix: "+PVM / 10 000 sąsiuvinių",
       size: "A4 (210 × 297 mm)",
     },
     valemileht: {
       name: "Vidinė priekinio viršelio pusė",
       description: "",
-      priceSuffix: "+PVM / 5000 sąsiuvinių",
+      priceSuffix: "+PVM / 10 000 sąsiuvinių",
       size: "A4 pusė (210 × 297 mm)",
     },
     tavaleht: {
       name: "Standartinio puslapio apačia",
       description:
         "Apatinė juosta standartiniame puslapyje. (iš viso 46 viename sąsiuvinyje)",
-      priceSuffix: "+PVM / 1 puslapis 5000 sąsiuvinių",
+      priceSuffix: "+PVM / 1 puslapis 10 000 sąsiuvinių",
       size: "A4 juosta (210 × 40 mm)",
     },
     vaheleht: {
       name: "Pilnas vidurinis puslapis",
       description:
         "Visas A4 puslapis sąsiuvinio viduryje. (iš viso 2 viename sąsiuvinyje)",
-      priceSuffix: "+PVM / 5000 sąsiuvinių",
+      priceSuffix: "+PVM / 10 000 sąsiuvinių",
       size: "A4 (210 × 297 mm)",
     },
     "tagakaane-sisekylg": {
       name: "Vidinė galinio viršelio pusė",
       description: "",
-      priceSuffix: "+PVM / 5000 sąsiuvinių",
+      priceSuffix: "+PVM / 10 000 sąsiuvinių",
       size: "A4 (210 × 297 mm)",
     },
     tagakaas: {
       name: "Galinis viršelis",
       description: "",
-      priceSuffix: "+PVM / 5000 sąsiuvinių",
+      priceSuffix: "+PVM / 10 000 sąsiuvinių",
       size: "A4 (210 × 297 mm)",
     },
   },

@@ -9,7 +9,7 @@ type PartnersPreviewProps = {
 
 export function PartnersPreview({
   title = "Previous partners",
-  subtitle = "Organisations that have used FreeNotes to reach students.",
+  subtitle = "Over the past 2 years we have distributed 30,000 notebooks to high school students in Estonia. Now we want to bring this to students in other countries as well.",
 }: PartnersPreviewProps = {}) {
   const preview = partnerCampaigns.slice(0, 8);
 

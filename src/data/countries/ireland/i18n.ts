@@ -236,39 +236,39 @@ export const irelandPageCopy: IrelandPageCopy = {
     esikaas: {
       name: "Front cover",
       description: "Highest visibility",
-      priceSuffix: "+VAT / 5000 notebooks",
+      priceSuffix: "+VAT / 10,000 notebooks",
       size: "A4 (210 × 297 mm)",
     },
     valemileht: {
       name: "Inside front cover",
       description: "",
-      priceSuffix: "+VAT / 5000 notebooks",
+      priceSuffix: "+VAT / 10,000 notebooks",
       size: "A4 half page (210 × 297 mm)",
     },
     tavaleht: {
       name: "Standard page footer",
       description:
         "The bottom strip on a standard page. (46 per notebook in total)",
-      priceSuffix: "+VAT / 1 page in 5000 notebooks",
+      priceSuffix: "+VAT / 1 page in 10,000 notebooks",
       size: "A4 strip (210 × 40 mm)",
     },
     vaheleht: {
       name: "Middle full page",
       description:
         "Full A4 page in the middle of the notebook. (2 per notebook in total)",
-      priceSuffix: "+VAT / 5000 notebooks",
+      priceSuffix: "+VAT / 10,000 notebooks",
       size: "A4 (210 × 297 mm)",
     },
     "tagakaane-sisekylg": {
       name: "Inside back cover",
       description: "",
-      priceSuffix: "+VAT / 5000 notebooks",
+      priceSuffix: "+VAT / 10,000 notebooks",
       size: "A4 (210 × 297 mm)",
     },
     tagakaas: {
       name: "Back cover",
       description: "",
-      priceSuffix: "+VAT / 5000 notebooks",
+      priceSuffix: "+VAT / 10,000 notebooks",
       size: "A4 (210 × 297 mm)",
     },
   },
