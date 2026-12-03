@@ -21,6 +21,8 @@ export type LithuaniaPageCopy = {
   howItWorks: {
     eyebrow: string;
     title: string;
+    imageSrc: string;
+    imageAlt: string;
     steps: Array<{ id: string; step: string; title: string; description: string }>;
   };
   benefits: {
@@ -35,8 +37,8 @@ export type LithuaniaPageCopy = {
       school: string;
       city: string;
       students: string;
-      notebooks: string;
     };
+    locationNames?: Record<string, string>;
     placeholderTag: string;
   };
   prices: {
@@ -114,13 +116,15 @@ const en: LithuaniaPageCopy = {
     headlineAccent1: "free notebooks",
     headlineMiddle: " to students with ",
     headlineAccent2: "your advertising",
-    imageAlt: "Stack of FreeNotes notebooks with a free notebooks sign",
+    imageAlt: "Open FreeNotes notebooks with advertising",
     primaryCta: "View upcoming batches",
     secondaryCta: "Contact us",
   },
   howItWorks: {
     eyebrow: "Process",
     title: "How it works",
+    imageSrc: "/free-notebooks.png",
+    imageAlt: "Stack of FreeNotes notebooks with a FREE NOTEBOOKS sign",
     steps: [
       {
         id: "advertise",
@@ -180,7 +184,10 @@ const en: LithuaniaPageCopy = {
       school: "School",
       city: "City",
       students: "Students",
-      notebooks: "Notebooks",
+    },
+    locationNames: {
+      lik: "Lithuanian College of Engineering",
+      "vda-kaunas": "Vilnius Academy of Arts – Kaunas Faculty",
     },
     placeholderTag: "placeholder",
   },
@@ -319,13 +326,15 @@ const lt: LithuaniaPageCopy = {
     headlineAccent1: "nemokamus sąsiuvinius",
     headlineMiddle: " studentams su ",
     headlineAccent2: "jūsų reklama",
-    imageAlt: "FreeNotes sąsiuvinių krūva su ženklu „Nemokami sąsiuviniai“",
+    imageAlt: "Atversti FreeNotes sąsiuviniai su reklama",
     primaryCta: "Žiūrėti artėjančias laidas",
     secondaryCta: "Susisiekti",
   },
   howItWorks: {
     eyebrow: "Procesas",
     title: "Kaip tai veikia",
+    imageSrc: "/nemokami-sasiuviniai.png",
+    imageAlt: "FreeNotes sąsiuvinių krūva su ženklu „Nemokami sąsiuviniai“",
     steps: [
       {
         id: "advertise",
@@ -385,7 +394,6 @@ const lt: LithuaniaPageCopy = {
       school: "Mokykla",
       city: "Miestas",
       students: "Studentai",
-      notebooks: "Sąsiuviniai",
     },
     placeholderTag: "laikina",
   },
@@ -584,6 +592,13 @@ export function getLocalizedLithuaniaInventory(
     }),
     batches: lithuaniaInventory.batches.map((batch) =>
       localizeBatch(batch, copy),
+    ),
+    distributionLocations: lithuaniaInventory.distributionLocations.map(
+      (location) => ({
+        ...location,
+        schoolName:
+          copy.distribution.locationNames?.[location.id] ?? location.schoolName,
+      }),
     ),
     teamContacts: lithuaniaInventory.teamContacts ?? [],
   };

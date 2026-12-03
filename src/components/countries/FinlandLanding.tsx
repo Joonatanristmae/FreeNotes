@@ -35,7 +35,6 @@ export function FinlandLanding({ locale }: FinlandLandingProps) {
     <>
       <Hero
         headline={headline}
-        imageSrc="/ilmaisia-vihkoja.png"
         imageAlt={copy.hero.imageAlt}
         primaryCta={{
           href: "#upcoming-batches",
@@ -48,7 +47,8 @@ export function FinlandLanding({ locale }: FinlandLandingProps) {
         eyebrow={copy.howItWorks.eyebrow}
         title={copy.howItWorks.title}
         steps={copy.howItWorks.steps}
-        imageAlt={copy.hero.imageAlt}
+        imageSrc={copy.howItWorks.imageSrc}
+        imageAlt={copy.howItWorks.imageAlt}
       />
 
       <Benefits title={copy.benefits.title} items={copy.benefits.items} />

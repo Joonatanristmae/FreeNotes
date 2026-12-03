@@ -22,7 +22,7 @@ export const finlandInventory: CountryInventory = {
     title: "FreeNotes Finland",
     subtitle:
       "Free notebooks for Finnish students, funded by advertising.",
-    image: "/ilmaisia-vihkoja.png",
+    image: "/uuemad%20vihkud%20avatud.png",
   },
   distributionLocations: [
     {

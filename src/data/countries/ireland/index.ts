@@ -22,7 +22,7 @@ export const irelandInventory: CountryInventory = {
     title: "FreeNotes Ireland",
     subtitle:
       "Free notebooks for Irish students, funded by advertising.",
-    image: "/free-notebooks.png",
+    image: "/uuemad%20vihkud%20avatud.png",
   },
   distributionLocations: [
     {

@@ -21,6 +21,8 @@ export type FinlandPageCopy = {
   howItWorks: {
     eyebrow: string;
     title: string;
+    imageSrc: string;
+    imageAlt: string;
     steps: Array<{ id: string; step: string; title: string; description: string }>;
   };
   benefits: {
@@ -35,7 +37,6 @@ export type FinlandPageCopy = {
       school: string;
       city: string;
       students: string;
-      notebooks: string;
     };
     placeholderTag: string;
   };
@@ -113,13 +114,15 @@ const en: FinlandPageCopy = {
     headlineAccent1: "free notebooks",
     headlineMiddle: " to students with ",
     headlineAccent2: "your advertising",
-    imageAlt: "Stack of FreeNotes notebooks with a free notebooks sign",
+    imageAlt: "Open FreeNotes notebooks with advertising",
     primaryCta: "View upcoming batches",
     secondaryCta: "Contact us",
   },
   howItWorks: {
     eyebrow: "Process",
     title: "How it works",
+    imageSrc: "/free-notebooks.png",
+    imageAlt: "Stack of FreeNotes notebooks with a FREE NOTEBOOKS sign",
     steps: [
       {
         id: "advertise",
@@ -179,7 +182,6 @@ const en: FinlandPageCopy = {
       school: "School",
       city: "City",
       students: "Students",
-      notebooks: "Notebooks",
     },
     placeholderTag: "placeholder",
   },
@@ -314,13 +316,15 @@ const fi: FinlandPageCopy = {
     headlineAccent1: "ilmaisia vihkoja",
     headlineMiddle: " opiskelijoille ",
     headlineAccent2: "mainoksellasi",
-    imageAlt: "Pino FreeNotes-vihkoja ja Ilmaisia vihkoja -kyltti",
+    imageAlt: "Avoimet FreeNotes-vihkot mainoksilla",
     primaryCta: "Katso tulevat erät",
     secondaryCta: "Ota yhteyttä",
   },
   howItWorks: {
     eyebrow: "Prosessi",
     title: "Näin se toimii",
+    imageSrc: "/ilmaisia-vihkoja.png",
+    imageAlt: "Pino FreeNotes-vihkoja ja Ilmaisia vihkoja -kyltti",
     steps: [
       {
         id: "advertise",
@@ -380,7 +384,6 @@ const fi: FinlandPageCopy = {
       school: "Koulu",
       city: "Kaupunki",
       students: "Opiskelijat",
-      notebooks: "Vihkot",
     },
     placeholderTag: "tilapäinen",
   },

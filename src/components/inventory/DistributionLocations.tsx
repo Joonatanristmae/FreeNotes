@@ -12,7 +12,6 @@ type DistributionLocationsProps = {
     school: string;
     city: string;
     students: string;
-    notebooks: string;
   };
   placeholderTag?: string;
 };
@@ -27,7 +26,6 @@ export function DistributionLocations({
     school: "School",
     city: "City",
     students: "Students",
-    notebooks: "Notebooks",
   },
   placeholderTag = "placeholder",
 }: DistributionLocationsProps) {
@@ -47,7 +45,7 @@ export function DistributionLocations({
 
         <div className="mt-8 overflow-hidden rounded-xl border border-ink/8 bg-white shadow-sm">
           <div className="overflow-x-auto">
-            <table className="w-full min-w-[560px] border-collapse text-left text-sm">
+            <table className="w-full min-w-[480px] border-collapse text-left text-sm">
               <thead>
                 <tr className="border-b border-ink/10 bg-sand/40">
                   <th className="px-4 py-3 font-semibold text-ink">
@@ -58,9 +56,6 @@ export function DistributionLocations({
                   </th>
                   <th className="px-4 py-3 text-right font-semibold text-ink">
                     {columns.students}
-                  </th>
-                  <th className="px-4 py-3 text-right font-semibold text-ink">
-                    {columns.notebooks}
                   </th>
                 </tr>
               </thead>
@@ -81,9 +76,6 @@ export function DistributionLocations({
                     <td className="px-4 py-3 text-muted">{location.city}</td>
                     <td className="px-4 py-3 text-right tabular-nums text-ink">
                       {formatCount(location.studentCount)}
-                    </td>
-                    <td className="px-4 py-3 text-right tabular-nums text-ink">
-                      {formatCount(location.notebookCount)}
                     </td>
                   </tr>
                 ))}

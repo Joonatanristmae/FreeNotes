@@ -28,6 +28,7 @@ type HowItWorksProps = {
   eyebrow?: string;
   title?: string;
   steps?: HowItWorksStep[];
+  imageSrc?: string;
   imageAlt?: string;
 };
 
@@ -35,6 +36,7 @@ export function HowItWorks({
   eyebrow = "Process",
   title = "How it works",
   steps = defaultSteps,
+  imageSrc = "/cropped_circle_image.png",
   imageAlt = "FreeNotes notebooks",
 }: HowItWorksProps) {
   return (
@@ -42,7 +44,7 @@ export function HowItWorks({
       <div className="mx-auto flex max-w-6xl flex-col gap-10 lg:flex-row lg:items-center lg:gap-12">
         <div className="relative mx-auto aspect-square w-full max-w-[18rem] shrink-0 sm:max-w-[20rem] lg:mx-0 lg:w-[20rem] lg:max-w-none">
           <Image
-            src="/cropped_circle_image.png"
+            src={imageSrc}
             alt={imageAlt}
             fill
             unoptimized
