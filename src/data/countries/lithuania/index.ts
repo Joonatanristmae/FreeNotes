@@ -1,5 +1,6 @@
 import type { CountryInventory } from "@/data/types";
 import { autumn2027 } from "./batch-autumn-2027";
+import { lithuaniaRates } from "./rates";
 
 /**
  * Lithuania country advertising page data.
@@ -49,7 +50,7 @@ export const lithuaniaInventory: CountryInventory = {
       image: "/hinnakiri2/esikaas.png",
       imageRotation: 0,
       imageAlignTop: true,
-      price: 2700,
+      price: lithuaniaRates.front,
       priceSuffix: "+VAT / 10,000 notebooks",
       isPlaceholder: true,
     },
@@ -57,10 +58,10 @@ export const lithuaniaInventory: CountryInventory = {
       id: "valemileht",
       name: "Inside front cover",
       description: "",
-      size: "A4 half page (210 × 297 mm)",
+      size: "A4 (210 × 297 mm)",
       image: "/hinnakiri2/valemileht.png",
       imageRotation: 0,
-      price: 400,
+      price: lithuaniaRates.insideFront,
       priceSuffix: "+VAT / 10,000 notebooks",
       isPlaceholder: true,
     },
@@ -73,7 +74,7 @@ export const lithuaniaInventory: CountryInventory = {
       image: "/hinnakiri2/tavaleht.png",
       imageRotation: 0,
       imageAlignTop: true,
-      price: 30,
+      price: lithuaniaRates.pageFooter,
       priceSuffix: "+VAT / 1 page in 10,000 notebooks",
       isPlaceholder: true,
     },
@@ -85,7 +86,7 @@ export const lithuaniaInventory: CountryInventory = {
       size: "A4 (210 × 297 mm)",
       image: "/hinnakiri2/vaheleht.png",
       imagePosition: "left",
-      price: 400,
+      price: lithuaniaRates.middlePage,
       priceSuffix: "+VAT / 10,000 notebooks",
       isPlaceholder: true,
     },
@@ -96,7 +97,7 @@ export const lithuaniaInventory: CountryInventory = {
       size: "A4 (210 × 297 mm)",
       image: "/hinnakiri2/tagakaane sisekülg.png",
       imagePosition: "left",
-      price: 400,
+      price: lithuaniaRates.insideBack,
       priceSuffix: "+VAT / 10,000 notebooks",
       isPlaceholder: true,
     },
@@ -107,7 +108,7 @@ export const lithuaniaInventory: CountryInventory = {
       size: "A4 (210 × 297 mm)",
       image: "/hinnakiri2/tagakaas.png",
       imageRotation: 0,
-      price: 1200,
+      price: lithuaniaRates.back,
       priceSuffix: "+VAT / 10,000 notebooks",
       isPlaceholder: true,
     },
@@ -125,11 +126,6 @@ export const lithuaniaInventory: CountryInventory = {
       id: "joonatan",
       name: "Joonatan Ristmäe",
       photo: "/meie fotod/joonatan.jpg",
-    },
-    {
-      id: "auguste",
-      name: "Augustė Jasaitytė",
-      photo: null,
     },
   ],
 };

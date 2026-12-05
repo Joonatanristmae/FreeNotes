@@ -1,5 +1,6 @@
 import type { NotebookBatch } from "@/data/types";
-import { createNotebookInventory } from "@/data/countries/_shared";
+import { createPlacementsFromRateCard } from "@/data/countries/_shared";
+import { finlandRates } from "./rates";
 
 export const autumn2027: NotebookBatch = {
   id: "fi-autumn-2027",
@@ -21,18 +22,5 @@ export const autumn2027: NotebookBatch = {
     previewImage: "/images/ad-insert.webp",
     pdfUrl: "/media-kits/finland-autumn-2027.pdf",
   },
-  placements: createNotebookInventory({
-    coverPrices: {
-      front: 2200,
-      back: 900,
-      insideFront: 700,
-      insideBack: 700,
-    },
-    pagePrice: 12,
-    pageCount: 48,
-    nameOverrides: {
-      "page-25": "Middle full page",
-      "page-26": "Middle full page",
-    },
-  }),
+  placements: createPlacementsFromRateCard(finlandRates),
 };

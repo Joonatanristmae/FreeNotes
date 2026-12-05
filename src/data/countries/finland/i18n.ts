@@ -255,7 +255,7 @@ const en: FinlandPageCopy = {
       name: "Inside front cover",
       description: "",
       priceSuffix: "+VAT / 10,000 notebooks",
-      size: "A4 half page (210 × 297 mm)",
+      size: "A4 (210 × 297 mm)",
     },
     tavaleht: {
       name: "Standard page footer",
@@ -457,7 +457,7 @@ const fi: FinlandPageCopy = {
       name: "Etukannen sisäpuoli",
       description: "",
       priceSuffix: "+ALV / 10 000 vihkoa",
-      size: "A4 puolikas (210 × 297 mm)",
+      size: "A4 (210 × 297 mm)",
     },
     tavaleht: {
       name: "Tavallisen sivun alatunniste",

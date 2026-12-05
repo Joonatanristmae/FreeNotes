@@ -1,5 +1,6 @@
 import type { CountryInventory } from "@/data/types";
 import { autumn2027 } from "./batch-autumn-2027";
+import { irelandRates } from "./rates";
 
 /**
  * Ireland country advertising page data.
@@ -67,7 +68,7 @@ export const irelandInventory: CountryInventory = {
       image: "/hinnakiri2/esikaas.png",
       imageRotation: 0,
       imageAlignTop: true,
-      price: 4600,
+      price: irelandRates.front,
       priceSuffix: "+VAT / 10,000 notebooks",
       isPlaceholder: true,
     },
@@ -75,10 +76,10 @@ export const irelandInventory: CountryInventory = {
       id: "valemileht",
       name: "Inside front cover",
       description: "",
-      size: "A4 half page (210 × 297 mm)",
+      size: "A4 (210 × 297 mm)",
       image: "/hinnakiri2/valemileht.png",
       imageRotation: 0,
-      price: 700,
+      price: irelandRates.insideFront,
       priceSuffix: "+VAT / 10,000 notebooks",
       isPlaceholder: true,
     },
@@ -91,7 +92,7 @@ export const irelandInventory: CountryInventory = {
       image: "/hinnakiri2/tavaleht.png",
       imageRotation: 0,
       imageAlignTop: true,
-      price: 50,
+      price: irelandRates.pageFooter,
       priceSuffix: "+VAT / 1 page in 10,000 notebooks",
       isPlaceholder: true,
     },
@@ -103,7 +104,7 @@ export const irelandInventory: CountryInventory = {
       size: "A4 (210 × 297 mm)",
       image: "/hinnakiri2/vaheleht.png",
       imagePosition: "left",
-      price: 700,
+      price: irelandRates.middlePage,
       priceSuffix: "+VAT / 10,000 notebooks",
       isPlaceholder: true,
     },
@@ -114,7 +115,7 @@ export const irelandInventory: CountryInventory = {
       size: "A4 (210 × 297 mm)",
       image: "/hinnakiri2/tagakaane sisekülg.png",
       imagePosition: "left",
-      price: 700,
+      price: irelandRates.insideBack,
       priceSuffix: "+VAT / 10,000 notebooks",
       isPlaceholder: true,
     },
@@ -125,7 +126,7 @@ export const irelandInventory: CountryInventory = {
       size: "A4 (210 × 297 mm)",
       image: "/hinnakiri2/tagakaas.png",
       imageRotation: 0,
-      price: 2000,
+      price: irelandRates.back,
       priceSuffix: "+VAT / 10,000 notebooks",
       isPlaceholder: true,
     },

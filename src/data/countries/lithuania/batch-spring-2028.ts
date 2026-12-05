@@ -1,5 +1,6 @@
 import type { NotebookBatch } from "@/data/types";
-import { createNotebookInventory } from "@/data/countries/_shared";
+import { createPlacementsFromRateCard } from "@/data/countries/_shared";
+import { lithuaniaRates } from "./rates";
 
 /**
  * PLACEHOLDER batch — replace with real Lithuania inventory when confirmed.
@@ -22,14 +23,5 @@ export const spring2028: NotebookBatch = {
     previewImage: "/images/ad-back-cover.webp",
     pdfUrl: "/media-kits/lithuania-spring-2028.pdf",
   },
-  placements: createNotebookInventory({
-    coverPrices: {
-      front: 2200,
-      back: 900,
-      insideFront: 700,
-      insideBack: 700,
-    },
-    pagePrice: 12,
-    pageCount: 48,
-  }),
+  placements: createPlacementsFromRateCard(lithuaniaRates),
 };

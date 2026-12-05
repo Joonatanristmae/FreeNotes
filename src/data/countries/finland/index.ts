@@ -1,5 +1,6 @@
 import type { CountryInventory } from "@/data/types";
 import { autumn2027 } from "./batch-autumn-2027";
+import { finlandRates } from "./rates";
 
 /**
  * Finland country advertising page data.
@@ -67,7 +68,7 @@ export const finlandInventory: CountryInventory = {
       image: "/hinnakiri2/esikaas.png",
       imageRotation: 0,
       imageAlignTop: true,
-      price: 3800,
+      price: finlandRates.front,
       priceSuffix: "+VAT / 10,000 notebooks",
       isPlaceholder: true,
     },
@@ -75,10 +76,10 @@ export const finlandInventory: CountryInventory = {
       id: "valemileht",
       name: "Inside front cover",
       description: "",
-      size: "A4 half page (210 × 297 mm)",
+      size: "A4 (210 × 297 mm)",
       image: "/hinnakiri2/valemileht.png",
       imageRotation: 0,
-      price: 600,
+      price: finlandRates.insideFront,
       priceSuffix: "+VAT / 10,000 notebooks",
       isPlaceholder: true,
     },
@@ -91,7 +92,7 @@ export const finlandInventory: CountryInventory = {
       image: "/hinnakiri2/tavaleht.png",
       imageRotation: 0,
       imageAlignTop: true,
-      price: 40,
+      price: finlandRates.pageFooter,
       priceSuffix: "+VAT / 1 page in 10,000 notebooks",
       isPlaceholder: true,
     },
@@ -103,7 +104,7 @@ export const finlandInventory: CountryInventory = {
       size: "A4 (210 × 297 mm)",
       image: "/hinnakiri2/vaheleht.png",
       imagePosition: "left",
-      price: 600,
+      price: finlandRates.middlePage,
       priceSuffix: "+VAT / 10,000 notebooks",
       isPlaceholder: true,
     },
@@ -114,7 +115,7 @@ export const finlandInventory: CountryInventory = {
       size: "A4 (210 × 297 mm)",
       image: "/hinnakiri2/tagakaane sisekülg.png",
       imagePosition: "left",
-      price: 600,
+      price: finlandRates.insideBack,
       priceSuffix: "+VAT / 10,000 notebooks",
       isPlaceholder: true,
     },
@@ -125,7 +126,7 @@ export const finlandInventory: CountryInventory = {
       size: "A4 (210 × 297 mm)",
       image: "/hinnakiri2/tagakaas.png",
       imageRotation: 0,
-      price: 1700,
+      price: finlandRates.back,
       priceSuffix: "+VAT / 10,000 notebooks",
       isPlaceholder: true,
     },
@@ -137,11 +138,6 @@ export const finlandInventory: CountryInventory = {
       id: "joonatan",
       name: "Joonatan Ristmäe",
       photo: "/meie fotod/joonatan.jpg",
-    },
-    {
-      id: "nikodemus",
-      name: "Niko Tommiska",
-      photo: null,
     },
   ],
 };
