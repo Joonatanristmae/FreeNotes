@@ -177,8 +177,7 @@ export const irelandPageCopy: IrelandPageCopy = {
   },
   prices: {
     title: "General pricelist",
-    subtitle:
-      "Advertising funds the production and free distribution of notebooks in Ireland.",
+    subtitle: "",
     placeholderNote:
       "Prices marked as placeholder are illustrative — replace with confirmed rates in country data.",
     sizePrefix: "Size:",

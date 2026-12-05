@@ -70,7 +70,6 @@ export const irelandInventory: CountryInventory = {
       imageAlignTop: true,
       price: irelandRates.front,
       priceSuffix: "+VAT / 10,000 notebooks",
-      isPlaceholder: true,
     },
     {
       id: "valemileht",
@@ -81,7 +80,6 @@ export const irelandInventory: CountryInventory = {
       imageRotation: 0,
       price: irelandRates.insideFront,
       priceSuffix: "+VAT / 10,000 notebooks",
-      isPlaceholder: true,
     },
     {
       id: "tavaleht",
@@ -94,7 +92,6 @@ export const irelandInventory: CountryInventory = {
       imageAlignTop: true,
       price: irelandRates.pageFooter,
       priceSuffix: "+VAT / 1 page in 10,000 notebooks",
-      isPlaceholder: true,
     },
     {
       id: "vaheleht",
@@ -106,7 +103,6 @@ export const irelandInventory: CountryInventory = {
       imagePosition: "left",
       price: irelandRates.middlePage,
       priceSuffix: "+VAT / 10,000 notebooks",
-      isPlaceholder: true,
     },
     {
       id: "tagakaane-sisekylg",
@@ -117,7 +113,6 @@ export const irelandInventory: CountryInventory = {
       imagePosition: "left",
       price: irelandRates.insideBack,
       priceSuffix: "+VAT / 10,000 notebooks",
-      isPlaceholder: true,
     },
     {
       id: "tagakaas",
@@ -128,7 +123,6 @@ export const irelandInventory: CountryInventory = {
       imageRotation: 0,
       price: irelandRates.back,
       priceSuffix: "+VAT / 10,000 notebooks",
-      isPlaceholder: true,
     },
   ],
   batches: [autumn2027],

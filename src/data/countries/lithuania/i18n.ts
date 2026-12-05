@@ -193,8 +193,7 @@ const en: LithuaniaPageCopy = {
   },
   prices: {
     title: "General pricelist",
-    subtitle:
-      "Advertising funds the production and free distribution of notebooks in Lithuania.",
+    subtitle: "",
     placeholderNote:
       "Prices marked as placeholder are illustrative — replace with confirmed rates in country data.",
     sizePrefix: "Size:",
@@ -399,8 +398,7 @@ const lt: LithuaniaPageCopy = {
   },
   prices: {
     title: "Kainoraštis",
-    subtitle:
-      "Reklama finansuoja sąsiuvinių gamybą ir nemokamą platinimą Lietuvoje.",
+    subtitle: "",
     placeholderNote:
       "Kainos, pažymėtos kaip laikinos, yra iliustratyvios — pakeiskite jas patvirtintomis šalies duomenyse.",
     sizePrefix: "Dydis:",

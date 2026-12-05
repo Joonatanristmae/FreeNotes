@@ -14,7 +14,7 @@ type AdvertisingPricesProps = {
 export function AdvertisingPrices({
   prices,
   title = "Advertising prices",
-  subtitle = "Advertising funds the production and free distribution of the notebooks.",
+  subtitle,
   placeholderNote = "Prices marked as placeholder are illustrative — replace with confirmed rates in country data.",
   sizePrefix = "Size:",
   moreInfoAria = "More info about",

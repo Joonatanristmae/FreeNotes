@@ -187,8 +187,7 @@ const en: FinlandPageCopy = {
   },
   prices: {
     title: "General pricelist",
-    subtitle:
-      "Advertising funds the production and free distribution of notebooks in Finland.",
+    subtitle: "",
     placeholderNote:
       "Prices marked as placeholder are illustrative — replace with confirmed rates in country data.",
     sizePrefix: "Size:",
@@ -389,8 +388,7 @@ const fi: FinlandPageCopy = {
   },
   prices: {
     title: "Hinnasto",
-    subtitle:
-      "Mainonnalla rahoitamme vihkojen valmistuksen ja ilmaisen jakelun Suomessa.",
+    subtitle: "",
     placeholderNote:
       "Tilapäisiksi merkityt hinnat ovat suuntaa-antavia — korvaa ne vahvistetuilla maan tiedoissa.",
     sizePrefix: "Koko:",

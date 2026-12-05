@@ -57,28 +57,24 @@ export const estoniaInventory: CountryInventory = {
       description:
         "Highest-visibility placement on the cover students see every day.",
       price: 2500,
-      isPlaceholder: true,
     },
     {
       id: "back-cover",
       name: "Back cover",
       description: "Strong presence whenever notebooks are in use or closed.",
       price: 1000,
-      isPlaceholder: true,
     },
     {
       id: "inside-front",
       name: "Inside front cover",
       description: "Premium inside placement facing the first notebook pages.",
       price: 800,
-      isPlaceholder: true,
     },
     {
       id: "inside-back",
       name: "Inside back cover",
       description: "Premium inside placement at the end of the notebook.",
       price: 800,
-      isPlaceholder: true,
     },
     {
       id: "page",
@@ -86,7 +82,6 @@ export const estoniaInventory: CountryInventory = {
       description:
         "Full page for detailed messaging, offers, or brand storytelling.",
       price: 15,
-      isPlaceholder: true,
     },
   ],
   batches: [autumn2027, spring2028],

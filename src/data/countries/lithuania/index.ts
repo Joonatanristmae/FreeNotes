@@ -12,8 +12,6 @@ import { lithuaniaRates } from "./rates";
  * - upcoming batches + placement availability
  * - previousPartners (leave [] until there are Lithuanian clients)
  * - teamContacts (names + photos for the contact section)
- *
- * Rows marked isPlaceholder: true are mock data — replace before launch.
  */
 export const lithuaniaInventory: CountryInventory = {
   slug: "lithuania",
@@ -52,7 +50,6 @@ export const lithuaniaInventory: CountryInventory = {
       imageAlignTop: true,
       price: lithuaniaRates.front,
       priceSuffix: "+VAT / 10,000 notebooks",
-      isPlaceholder: true,
     },
     {
       id: "valemileht",
@@ -63,7 +60,6 @@ export const lithuaniaInventory: CountryInventory = {
       imageRotation: 0,
       price: lithuaniaRates.insideFront,
       priceSuffix: "+VAT / 10,000 notebooks",
-      isPlaceholder: true,
     },
     {
       id: "tavaleht",
@@ -76,7 +72,6 @@ export const lithuaniaInventory: CountryInventory = {
       imageAlignTop: true,
       price: lithuaniaRates.pageFooter,
       priceSuffix: "+VAT / 1 page in 10,000 notebooks",
-      isPlaceholder: true,
     },
     {
       id: "vaheleht",
@@ -88,7 +83,6 @@ export const lithuaniaInventory: CountryInventory = {
       imagePosition: "left",
       price: lithuaniaRates.middlePage,
       priceSuffix: "+VAT / 10,000 notebooks",
-      isPlaceholder: true,
     },
     {
       id: "tagakaane-sisekylg",
@@ -99,7 +93,6 @@ export const lithuaniaInventory: CountryInventory = {
       imagePosition: "left",
       price: lithuaniaRates.insideBack,
       priceSuffix: "+VAT / 10,000 notebooks",
-      isPlaceholder: true,
     },
     {
       id: "tagakaas",
@@ -110,7 +103,6 @@ export const lithuaniaInventory: CountryInventory = {
       imageRotation: 0,
       price: lithuaniaRates.back,
       priceSuffix: "+VAT / 10,000 notebooks",
-      isPlaceholder: true,
     },
   ],
   batches: [autumn2027],
