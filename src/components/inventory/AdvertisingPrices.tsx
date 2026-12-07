@@ -9,6 +9,7 @@ type AdvertisingPricesProps = {
   placeholderNote?: string;
   sizePrefix?: string;
   moreInfoAria?: string;
+  currencySymbolPosition?: "prefix" | "suffix";
 };
 
 export function AdvertisingPrices({
@@ -18,6 +19,7 @@ export function AdvertisingPrices({
   placeholderNote = "Prices marked as placeholder are illustrative — replace with confirmed rates in country data.",
   sizePrefix = "Size:",
   moreInfoAria = "More info about",
+  currencySymbolPosition = "suffix",
 }: AdvertisingPricesProps) {
   const hasPlaceholders = prices.some((price) => price.isPlaceholder);
 
@@ -40,6 +42,7 @@ export function AdvertisingPrices({
               item={item}
               sizePrefix={sizePrefix}
               moreInfoAria={moreInfoAria}
+              currencySymbolPosition={currencySymbolPosition}
             />
           ))}
         </div>

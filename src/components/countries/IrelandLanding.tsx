@@ -70,6 +70,7 @@ export function IrelandLanding() {
         placeholderNote={copy.prices.placeholderNote}
         sizePrefix={copy.prices.sizePrefix}
         moreInfoAria={copy.prices.moreInfoAria}
+        currencySymbolPosition="prefix"
       />
 
       <CountryBatchesSection inventory={inventory} market="ie" />

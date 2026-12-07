@@ -6,9 +6,14 @@ import type { AdvertisingPrice } from "@/data/types";
 import { formatPrice } from "@/data/countries/_shared";
 import { cn, encodeAssetPath } from "@/lib/utils";
 
-function formatPriceAmount(price: number): string {
-  if (Number.isInteger(price)) return `${price}€`;
-  return `${price.toFixed(1).replace(".", ",")}€`;
+function formatPriceAmount(
+  price: number,
+  currencySymbolPosition: "prefix" | "suffix" = "suffix",
+): string {
+  const amount = Number.isInteger(price)
+    ? `${price}`
+    : price.toFixed(1).replace(".", ",");
+  return currencySymbolPosition === "prefix" ? `€${amount}` : `${amount}€`;
 }
 
 function formatPriceSuffix(suffix: string): string {
@@ -41,12 +46,14 @@ type AdvertisingPriceCardProps = {
   item: AdvertisingPrice;
   sizePrefix?: string;
   moreInfoAria?: string;
+  currencySymbolPosition?: "prefix" | "suffix";
 };
 
 export function AdvertisingPriceCard({
   item,
   sizePrefix = "Size:",
   moreInfoAria = "More info about",
+  currencySymbolPosition = "suffix",
 }: AdvertisingPriceCardProps) {
   const imageOnLeft = item.imagePosition === "left";
   const imageRotation = item.imageRotation ?? (imageOnLeft ? 0 : 14);
@@ -245,7 +252,7 @@ export function AdvertisingPriceCard({
                 )}
               >
                 {item.priceSuffix
-                  ? formatPriceAmount(item.price)
+                  ? formatPriceAmount(item.price, currencySymbolPosition)
                   : formatPrice(item.price)}
                 {item.priceSuffix ? (
                   item.priceSuffix.startsWith("+") && !raisedPriceLayout ? (
