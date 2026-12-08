@@ -14,7 +14,6 @@ export const siteConfig = {
 export const navLinks: NavLink[] = [
   { label: "Countries", href: "/international#countries" },
   { label: "Partners", href: "/international#partners" },
-  { label: "About", href: "/about" },
 ];
 
 export const globalStats: Statistic[] = [
